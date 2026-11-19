@@ -79,10 +79,7 @@ document.addEventListener("DOMContentLoaded", function () {
     <footer class="bg-navy text-white py-4 mt-auto">
         <div class="container text-center">
             <p class="mb-1 fw-semibold">Școala Gimnazială „Ioniță Sandu Sturdza” Săucești</p>
-            <p class="small text-white-50 mb-2">
-                Localitatea Săucești, Județul Bacău • Tel: 0234 / 215 338 • Email: scoalaissturdza@gmail.com
-            </p>
-            <small class="text-white-50">© 2026 Toate drepturile rezervate.</small>
+            <small class="text-white-50">© 2026 Toate drepturile rezervate</small>
         </div>
     </footer>
     `;
