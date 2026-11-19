@@ -2,8 +2,7 @@ document.addEventListener("DOMContentLoaded", function () {
     // 1. Codul pentru Bara de Navigare
     const navbarHTML = `
     <nav class="navbar navbar-expand-lg navbar-dark bg-navy sticky-top shadow-sm">
-        <nav class="navbar navbar-expand-lg navbar-dark bg-navy sticky-top shadow-sm">
-        <div class="container-fluid px-3 px-lg-4">
+        <div class="container-fluid px-3 px-lg-5">
             <a class="navbar-brand d-flex align-items-center fw-bold text-wrap" href="index.html">
                 <i class="bi bi-mortarboard-fill text-gold me-2 fs-4 flex-shrink-0"></i>
                 <span class="fs-6">Școala Gimnazială „Ioniță Sandu Sturdza” Săucești</span>
@@ -12,7 +11,7 @@ document.addEventListener("DOMContentLoaded", function () {
                 <span class="navbar-toggler-icon"></span>
             </button>
 
-            <div class="collapse navbar-collapse" id="meniuPrincipal">
+            <div class="collapse navbar-collapse justify-content-end" id="meniuPrincipal">
                 <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
                     <li class="nav-item">
                         <a class="nav-link" href="index.html">Acasă</a>
