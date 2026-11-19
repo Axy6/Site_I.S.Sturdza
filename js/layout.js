@@ -3,9 +3,9 @@ document.addEventListener("DOMContentLoaded", function () {
     const navbarHTML = `
     <nav class="navbar navbar-expand-lg navbar-dark bg-navy sticky-top shadow-sm">
         <div class="container">
-            <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html">
-                <i class="bi bi-mortarboard-fill text-gold me-2 fs-4"></i>
-                <span>Școala „I.S. Sturdza”</span>
+            <a class="navbar-brand d-flex align-items-center fw-bold text-wrap" href="index.html" style="max-width: 78%;">
+                <i class="bi bi-mortarboard-fill text-gold me-2 fs-4 flex-shrink-0"></i>
+                <span class="fs-6">Școala Gimnazială „Ioniță Sandu Sturdza” Săucești</span>
             </a>
             <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#meniuPrincipal">
                 <span class="navbar-toggler-icon"></span>
