@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Școala Gimnazială „Ioniță Sandu Sturdza” Săucești</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Meniul se încarcă automat din js/layout.js -->
+    <div id="navbar-placeholder"></div>
+
+    <main>
+        <!-- Header de pagină -->
+        <section class="bg-navy text-white py-5">
+            <div class="container py-3 text-center">
+                <h1 class="display-5 fw-bold mb-2">Contact</h1>
+                <p class="lead text-white-50 mb-0">
+                    Date de contact, programul secretariatului și localizarea școlii
+                </p>
+            </div>
+        </section>
+
+        <!-- Carduri cu date de contact -->
+        <section class="py-5 bg-light">
+            <div class="container py-2">
+                <div class="row g-4 mb-5">
+                    <!-- Adresă -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-4">
+                            <div class="mx-auto bg-navy text-gold rounded-circle d-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <i class="bi bi-geo-alt-fill fs-4"></i>
+                            </div>
+                            <h5 class="fw-bold text-navy mb-2">Adresă</h5>
+                            <p class="text-muted small mb-0">
+                                Comuna Săucești, Jud. Bacău<br>
+                                Cod poștal: 607540
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Telefon / Fax -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-4">
+                            <div class="mx-auto bg-navy text-gold rounded-circle d-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <i class="bi bi-telephone-fill fs-4"></i>
+                            </div>
+                            <h5 class="fw-bold text-navy mb-2">Telefon / Fax</h5>
+                            <p class="text-muted small mb-2">Secretariat & Conducere</p>
+                            <a href="tel:0234215129" class="fw-bold text-navy text-decoration-none">
+                                0234 215 129
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-4">
+                            <div class="mx-auto bg-navy text-gold rounded-circle d-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <i class="bi bi-envelope-fill fs-4"></i>
+                            </div>
+                            <h5 class="fw-bold text-navy mb-2">E-mail</h5>
+                            <p class="text-muted small mb-2">Corespondență oficială</p>
+                            <a href="mailto:scoalasaucesti@gmail.com" class="fw-bold text-navy text-decoration-none text-break">
+                                scoalasaucesti@gmail.com
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Program Secretariat -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 border-0 shadow-sm rounded-4 text-center p-4">
+                            <div class="mx-auto bg-gold text-navy rounded-circle d-flex align-items-center justify-content-center mb-3" style="width: 60px; height: 60px;">
+                                <i class="bi bi-clock-fill fs-4"></i>
+                            </div>
+                            <h5 class="fw-bold text-navy mb-2">Program Secretariat</h5>
+                            <p class="text-muted small mb-0">
+                                Luni – Vineri: 08:00 – 16:00<br>
+                                <span class="text-muted">Relații cu publicul: 09:00 – 14:00</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hartă Google Maps -->
+                <div class="card border-0 shadow-sm rounded-4 overflow-hidden">
+                    <div class="card-header bg-white border-0 py-3 px-4">
+                        <h5 class="fw-bold text-navy mb-0">
+                            <i class="bi bi-map-fill text-gold me-2"></i>Localizare pe hartă
+                        </h5>
+                    </div>
+                    <div class="ratio ratio-21x9" style="min-height: 350px;">
+                        <iframe 
+                            src="https://www.google.com/maps?q=Scoala+Gimnaziala+Ionita+Sandu+Sturdza+Saucesti+Bacau&output=embed" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Subsolul se încarcă automat din js/layout.js -->
+    <div id="footer-placeholder"></div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/layout.js"></script>
+</body>
+</html>
