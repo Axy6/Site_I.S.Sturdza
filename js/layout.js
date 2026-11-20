@@ -27,10 +27,8 @@ document.addEventListener("DOMContentLoaded", function () {
                             <li><a class="dropdown-item" href="cadre-didactice.html">Cadre didactice</a></li>
                             <li><a class="dropdown-item" href="oferta-educationala.html">Oferta educațională</a></li>
                             <li><hr class="dropdown-divider"></li>
-                            <li><h6 class="dropdown-header text-uppercase small text-muted">Organizare</h6></li>
-                            <li><a class="dropdown-item" href="organizare.html">Organizare generală</a></li>
-                            <li><a class="dropdown-item" href="organizare.html#roi">ROI (Regulament Intern)</a></li>
-                            <li><a class="dropdown-item" href="organizare.html#pdi">PDI (Dezvoltare Instituțională)</a></li>
+                            <li><h6 class="dropdown-header text-uppercase small text-muted">Organizare și Documente Oficiale</h6></li>
+                            <li><a class="dropdown-item" href="documente.html">Organizare și Documente</a></li>
                         </ul>
                     </li>
 
