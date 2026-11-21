@@ -39,7 +39,7 @@ document.addEventListener("DOMContentLoaded", function () {
                         </a>
                         <ul class="dropdown-menu dropdown-menu-custom shadow border-0">
                             <li><a class="dropdown-item" href="inscrieri-pregatitoare.html">Înscrieri clasa pregătitoare</a></li>
-                            <li><a class="dropdown-item" href="burse.html">Burse 2025–2026</a></li>
+                            <li><a class="dropdown-item" href="burse.html">Burse 2026–2027</a></li>
                             <li><a class="dropdown-item" href="evaluare-nationala.html">Evaluarea Națională</a></li>
                             <li><hr class="dropdown-divider"></li>
                             <li><a class="dropdown-item" href="adrese-utile.html">Adrese utile</a></li>
