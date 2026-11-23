@@ -38,7 +38,7 @@ document.addEventListener("DOMContentLoaded", function () {
                             Elevi & Părinți
                         </a>
                         <ul class="dropdown-menu dropdown-menu-custom shadow border-0">
-                            <li><a class="dropdown-item" href="inscrieri-gradinita.html">Înscriere Grădiniță</a></li>
+                            <li><a class="dropdown-item" href="inscrieri-gradinita.html">Înscrieri grădiniță</a></li>
                             <li><a class="dropdown-item" href="inscrieri-pregatitoare.html">Înscrieri clasa pregătitoare</a></li>
                             <li><a class="dropdown-item" href="burse.html">Burse 2026–2027</a></li>
                             <li><a class="dropdown-item" href="evaluare-nationala.html">Evaluarea Națională</a></li>
