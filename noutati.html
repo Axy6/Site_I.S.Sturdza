@@ -3,44 +3,114 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Noutăți și Anunțuri • Școala „I.S. Sturdza” Săucești</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <title>Noutăți | Școala Gimnazială „Ioniță Sandu Sturdza” Săucești</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="d-flex flex-column min-vh-100">
+<body>
 
+    <!-- Meniul se încarcă automat din js/layout.js -->
     <div id="navbar-placeholder"></div>
 
-    <header class="page-header text-center">
-        <div class="container">
-            <h1 class="font-serif fw-bold mb-2">Noutăți și Anunțuri</h1>
-            <p class="text-white-50 mb-0">Cele mai recente informări pentru elevi și părinți</p>
-        </div>
-    </header>
-
-    <main class="container py-5">
-        <div class="row justify-content-center">
-            <div class="col-lg-9">
-                <!-- Anunț 1 -->
-                <article class="card border-0 shadow-sm rounded-4 p-4 mb-4">
-                    <div class="d-flex justify-content-between align-items-center mb-2">
-                        <span class="badge bg-gold text-navy">Anunț oficial</span>
-                        <small class="text-muted"><i class="bi bi-calendar3 me-1"></i> Noiembrie 2026</small>
-                    </div>
-                    <h4 class="font-serif text-navy fw-bold">Lansarea noului site al școlii</h4>
-                    <p class="text-secondary mb-0">
-                        Bine ați venit pe noua platformă online a Școlii Gimnaziale „Ioniță Sandu Sturdza” Săucești. Aici veți găsi rapid toate documentele oficiale, anunțurile și informațiile utile pentru anul școlar în curs.
-                    </p>
-                </article>
+    <main>
+        <!-- Header de pagină -->
+        <section class="bg-navy text-white py-5">
+            <div class="container py-3 text-center">
+                <h1 class="display-5 fw-bold mb-2">Noutăți și Anunțuri</h1>
+                <p class="lead text-white-50 mb-0">
+                    Cele mai recente proiecte, vești și activități din comunitatea noastră școlară
+                </p>
             </div>
-        </div>
+        </section>
+
+        <!-- Secțiunea Noutăți -->
+        <section class="py-5 bg-light">
+            <div class="container py-2">
+
+                <!-- Articol 1: Proiectul PRIMII -->
+                <article class="card border-0 shadow-sm rounded-4 overflow-hidden mb-4">
+                    <div class="row g-0">
+                        <!-- Afișul proiectului -->
+                        <div class="col-lg-5 bg-white d-flex align-items-center justify-content-center p-3 p-lg-4">
+                            <img src="img/proiect-primii.jpeg" alt="Proiectul PRIMII - Școala după școală" class="img-fluid rounded-4 shadow-sm">
+                        </div>
+
+                        <!-- Conținutul anunțului -->
+                        <div class="col-lg-7 p-4 p-lg-5 bg-white d-flex flex-column justify-content-center">
+                            <div class="d-flex flex-wrap align-items-center gap-2 mb-3">
+                                <span class="badge bg-gold text-navy fw-bold px-3 py-2">Proiect Național</span>
+                                <span class="badge bg-navy text-white px-3 py-2">Program Gratuit</span>
+                            </div>
+
+                            <h2 class="fw-bold text-navy mb-3">
+                                Program gratuit „Școala după școală” – prin proiectul PRIMII!
+                            </h2>
+
+                            <p class="text-muted mb-4">
+                                Suntem bucuroși să anunțăm că școala noastră este câștigătoarea proiectului <strong>PRIMII</strong>, prin care vom oferi elevilor din învățământul primar oportunități noi de învățare, dezvoltare și petrecere a timpului într-un mod plăcut și educativ!
+                            </p>
+
+                            <!-- Cui se adresează -->
+                            <div class="bg-light rounded-3 p-3 mb-3 border">
+                                <h6 class="fw-bold text-navy mb-1">
+                                    <i class="bi bi-stars text-gold me-2"></i>Cui se adresează?
+                                </h6>
+                                <p class="text-muted small mb-0">
+                                    Tuturor copiilor din clasele primare (<strong>clasa pregătitoare – clasa a IV-a</strong>) de pe raza comunei Săucești (Săucești, Schineni, Siretu, Șerbești).
+                                </p>
+                            </div>
+
+                            <div class="row g-3 mb-4">
+                                <!-- Cine desfășoară activitățile -->
+                                <div class="col-md-5">
+                                    <h6 class="fw-bold text-navy mb-2">
+                                        <i class="bi bi-people-fill text-gold me-2"></i>Echipa de coordonare
+                                    </h6>
+                                    <ul class="list-unstyled small text-muted mb-0">
+                                        <li class="mb-1"><i class="bi bi-dot text-gold fs-5 align-middle"></i>Învățători</li>
+                                        <li class="mb-1"><i class="bi bi-dot text-gold fs-5 align-middle"></i>Profesori de diferite discipline</li>
+                                        <li class="mb-1"><i class="bi bi-dot text-gold fs-5 align-middle"></i>Psiholog</li>
+                                        <li><i class="bi bi-dot text-gold fs-5 align-middle"></i>Logoped</li>
+                                    </ul>
+                                </div>
+
+                                <!-- Beneficii -->
+                                <div class="col-md-7">
+                                    <h6 class="fw-bold text-navy mb-2">
+                                        <i class="bi bi-gift-fill text-gold me-2"></i>Beneficii pentru copii
+                                    </h6>
+                                    <ul class="list-unstyled small text-muted mb-0">
+                                        <li class="mb-1"><i class="bi bi-check-circle-fill text-gold me-2"></i>Program gratuit „Școala după școală”</li>
+                                        <li class="mb-1"><i class="bi bi-check-circle-fill text-gold me-2"></i>Sprijin la teme, recuperare și lecții individualizate</li>
+                                        <li class="mb-1"><i class="bi bi-check-circle-fill text-gold me-2"></i>Hrană pentru elevii participanți</li>
+                                        <li class="mb-1"><i class="bi bi-check-circle-fill text-gold me-2"></i>Ghiozdane echipate cu rechizite școlare</li>
+                                        <li class="mb-1"><i class="bi bi-check-circle-fill text-gold me-2"></i>Excursii, vizite educative și activități extracurriculare</li>
+                                        <li><i class="bi bi-check-circle-fill text-gold me-2"></i>Consiliere psihologică și sprijin logopedic</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+                            <div class="border-top pt-3">
+                                <p class="text-navy fw-semibold small mb-1">
+                                    Ne dorim ca fiecare copil să se simtă sprijinit, încurajat și valorizat, să învețe cu bucurie și să aibă parte de experiențe care să-i dezvolte încrederea în propriile forțe.
+                                </p>
+                                <p class="text-muted small mb-0 fst-italic">
+                                    Investim în educație, investim în copii, investim în viitor! Împreună construim șanse egale și un început mai bun pentru fiecare elev.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
     </main>
 
+    <!-- Subsolul se încarcă automat din js/layout.js -->
     <div id="footer-placeholder"></div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/layout.js"></script>
 </body>
 </html>
