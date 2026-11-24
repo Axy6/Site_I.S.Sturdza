@@ -3,51 +3,125 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Revista Școlii • Școala „I.S. Sturdza” Săucești</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <title>Revista Școlii | Școala Gimnazială „Ioniță Sandu Sturdza” Săucești</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="d-flex flex-column min-vh-100">
+<body>
 
+    <!-- Meniul se încarcă automat din js/layout.js -->
     <div id="navbar-placeholder"></div>
 
-    <header class="page-header text-center">
-        <div class="container">
-            <h1 class="font-serif fw-bold mb-2">Revista Școlii</h1>
-            <p class="text-white-50 mb-0">Creații literare, articole și momente surprinse de elevii noștri</p>
-        </div>
-    </header>
+    <main>
+        <!-- Header de pagină -->
+        <section class="bg-navy text-white py-5">
+            <div class="container py-3 text-center">
+                <span class="badge bg-gold text-navy fw-bold px-3 py-2 mb-3">ISSN 2286-3656</span>
+                <h1 class="display-5 fw-bold mb-2">Revista Școlii – „Șoapta Gândului”</h1>
+                <p class="lead text-white-50 mb-0">
+                    Publicația elevilor și cadrelor didactice de la Școala Gimnazială „Ioniță Sandu Sturdza” Săucești
+                </p>
+            </div>
+        </section>
 
-    <main class="container py-5">
-        <div class="row g-4">
-            <div class="col-md-6">
-                <div class="card border-0 shadow-sm rounded-4 p-4">
-                    <div class="row align-items-center g-3">
-                        <div class="col-auto">
-                            <div class="icon-box bg-navy text-gold rounded-3 d-flex align-items-center justify-content-center">
-                                <i class="bi bi-book-fill fs-2"></i>
+        <section class="py-5 bg-light">
+            <div class="container py-2">
+
+                <!-- Motto -->
+                <div class="card border-0 shadow-sm rounded-4 p-4 mb-5 text-center bg-white">
+                    <i class="bi bi-quote text-gold fs-1 mb-2"></i>
+                    <blockquote class="blockquote mb-2">
+                        <p class="fst-italic text-navy mb-0">
+                            „Menirea firească a școlii nu e să dea învățătură, ci să deștepte, cultivând destoinicirile intelectuale în inima copilului, trebuința de a învăța toată viața.”
+                        </p>
+                    </blockquote>
+                    <footer class="blockquote-footer mt-1 mb-0">Ioan Slavici</footer>
+                </div>
+
+                <!-- Card Ediția Curentă: Nr. 14 -->
+                <div class="card border-0 shadow-sm rounded-4 overflow-hidden mb-5">
+                    <div class="row g-0 align-items-center">
+                        <div class="col-md-4 bg-navy text-white p-4 p-md-5 text-center d-flex flex-column justify-content-center align-self-stretch">
+                            <div class="mx-auto bg-gold text-navy rounded-circle d-flex align-items-center justify-content-center mb-3" style="width: 72px; height: 72px;">
+                                <i class="bi bi-journal-richtext fs-2"></i>
                             </div>
+                            <span class="badge bg-gold text-navy fw-bold mx-auto mb-2 px-3 py-2">Nr. 14 • Iunie 2022</span>
+                            <h4 class="fw-bold mb-1">Șoapta Gândului</h4>
+                            <small class="text-white-50">ISSN-L 2286-3656 • 75 pagini</small>
                         </div>
-                        <div class="col">
-                            <h5 class="fw-bold text-navy mb-1">Revista Școlii — Numărul curent</h5>
-                            <p class="text-muted small mb-0">Ediție digitală • Format PDF</p>
-                        </div>
-                        <div class="col-12">
-                            <a href="documente/revista-scolii.pdf" target="_blank" class="btn btn-navy w-100">
-                                <i class="bi bi-eye me-1"></i> Citește revista
+
+                        <div class="col-md-8 p-4 p-md-5 bg-white">
+                            <h3 class="fw-bold text-navy mb-3">Ediția Nr. 14 – Iunie 2022</h3>
+                            <p class="text-muted mb-4">
+                                Un spațiu de manifestare artistică și educațională dedicat elevilor și profesorilor din școlile comunei Săucești (Săucești, Siretu, Bogdan-Vodă).
+                            </p>
+
+                            <ul class="list-unstyled small text-muted mb-4">
+                                <li class="mb-2">
+                                    <i class="bi bi-person-check-fill text-gold me-2"></i>
+                                    <strong>Coordonatori:</strong> Prof. Ana-Maria Strilciuc &amp; Dir. Prof. Andrei Vatră
+                                </li>
+                                <li class="mb-2">
+                                    <i class="bi bi-palette-fill text-gold me-2"></i>
+                                    <strong>Copertă realizată de:</strong> Ane-Mary Melecciu
+                                </li>
+                                <li>
+                                    <i class="bi bi-people-fill text-gold me-2"></i>
+                                    <strong>Colectiv de redacție:</strong> Elevii și cadrele didactice ale Școlii Gimnaziale „I.S. Sturdza” Săucești
+                                </li>
+                            </ul>
+
+                            <a href="documente/Revista_scolii_nr14.pdf" target="_blank" class="btn bg-gold text-navy fw-bold px-4 py-3 rounded-3">
+                                <i class="bi bi-book-half me-2"></i>Citește Revista (PDF)
                             </a>
                         </div>
                     </div>
                 </div>
+
+                <!-- Ce găsești în acest număr -->
+                <div class="text-center mb-4">
+                    <h3 class="fw-bold text-navy">Din cuprinsul revistei</h3>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center">
+                            <i class="bi bi-feather text-gold fs-2 mb-2"></i>
+                            <h6 class="fw-bold text-navy">Creații literare</h6>
+                            <p class="text-muted small mb-0">Povești, poezii, compuneri, basme și exerciții de scriere creativă ale elevilor.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center">
+                            <i class="bi bi-brush-fill text-gold fs-2 mb-2"></i>
+                            <h6 class="fw-bold text-navy">Simfonia culorilor</h6>
+                            <p class="text-muted small mb-0">Desene, picturi și lucrări premiate la concursuri județene și naționale.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center">
+                            <i class="bi bi-camera-fill text-gold fs-2 mb-2"></i>
+                            <h6 class="fw-bold text-navy">Viața școlii</h6>
+                            <p class="text-muted small mb-0">Activități de la grădiniță și clasa pregătitoare, excursii și „Gânduri de absolvent”.</p>
+                        </div>
+                    </div>
+                    <div class="col-md-6 col-lg-3">
+                        <div class="card h-100 border-0 shadow-sm rounded-4 p-4 text-center">
+                            <i class="bi bi-lightbulb-fill text-gold fs-2 mb-2"></i>
+                            <h6 class="fw-bold text-navy">Articole educative</h6>
+                            <p class="text-muted small mb-0">Lectură, limbi străine, educație ecologică, educație financiară și jocuri didactice.</p>
+                        </div>
+                    </div>
+                </div>
+
             </div>
-        </div>
+        </section>
     </main>
 
+    <!-- Subsolul se încarcă automat din js/layout.js -->
     <div id="footer-placeholder"></div>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script src="js/layout.js"></script>
 </body>
 </html>
