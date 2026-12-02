@@ -111,6 +111,91 @@
                 </div>
             </div>
 
+            <!-- PROIECT 2: Școala de vară „Lumea copiilor” -->
+            <div class="accordion-item border-0 shadow-sm rounded-4 overflow-hidden mb-3">
+                <h2 class="accordion-header" id="headingScoalaVara">
+                    <button class="accordion-button collapsed bg-white p-4 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#collapseScoalaVara" aria-expanded="false" aria-controls="collapseScoalaVara">
+                        <div class="d-flex flex-column flex-md-row align-items-md-center justify-content-between w-100 pe-3 gap-2">
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="bg-gold text-navy rounded-3 p-2 px-3 flex-shrink-0">
+                                    <i class="bi bi-sun-fill fs-4"></i>
+                                </div>
+                                <div>
+                                    <span class="font-serif fw-bold text-navy fs-5 d-block">
+                                        Școala de vară „Lumea copiilor” – o vară a bucuriei, prieteniei și descoperirii!
+                                    </span>
+                                    <small class="text-muted">
+                                        Proiect comunitar gratuit • Deschis tuturor copiilor din comuna Săucești
+                                    </small>
+                                </div>
+                            </div>
+                            <div class="d-flex align-items-center gap-2 flex-shrink-0">
+                                <span class="badge bg-navy text-gold px-3 py-2">Gratuit</span>
+                                <span class="badge bg-light text-navy border px-3 py-2">
+                                    <i class="bi bi-images me-1"></i>Detalii &amp; Foto
+                                </span>
+                            </div>
+                        </div>
+                    </button>
+                </h2>
+
+                <div id="collapseScoalaVara" class="accordion-collapse collapse" aria-labelledby="headingScoalaVara" data-bs-parent="#accordionProiecte">
+                    <div class="accordion-body p-4 p-lg-5 bg-white border-top">
+                        <!-- Textul de prezentare -->
+                        <div class="row g-4 mb-4">
+                            <div class="col-lg-8">
+                                <p class="fs-6 text-navy fw-semibold mb-3">
+                                    „Vara este mai frumoasă atunci când este trăită împreună!” Sub acest motto se desfășoară Școala de vară „Lumea copiilor”, un proiect dedicat copiilor din comuna Săucești, care își propune să transforme vacanța de vară într-o perioadă plină de experiențe frumoase, activități educative și momente de neuitat.
+                                </p>
+                                <p class="text-secondary mb-3">
+                                    Proiectul este realizat în mod <strong>gratuit</strong>, prin implicarea voluntară a cadrelor didactice și a voluntarilor, fiind deschis tuturor copiilor de pe raza comunei Săucești, indiferent de vârstă sau de școala la care învață.
+                                </p>
+                                <p class="text-secondary mb-3">
+                                    Pe parcursul activităților, copiii au ocazia să participe la ateliere creative, jocuri educative și recreative, activități sportive, activități artistice, lectură, experimente și numeroase provocări menite să le stimuleze imaginația, curiozitatea și dorința de a învăța.
+                                </p>
+                                <p class="text-secondary mb-0">
+                                    Dincolo de activitățile propuse, „Lumea copiilor” înseamnă prietenie, colaborare, socializare, încredere și bucuria de a petrece timpul împreună. Este un spațiu în care fiecare copil este încurajat să se exprime liber, să descopere lucruri noi, să își valorifice talentul și să își facă prieteni.
+                                </p>
+                            </div>
+
+                            <!-- Caseta detalii proiect -->
+                            <div class="col-lg-4">
+                                <div class="bg-light rounded-4 p-4 h-100 border">
+                                    <h6 class="font-serif fw-bold text-navy mb-2">
+                                        <i class="bi bi-heart-fill text-gold me-2"></i>Spiritul proiectului
+                                    </h6>
+                                    <p class="text-secondary small mb-3">
+                                        Prin dăruirea, implicarea și generozitatea voluntarilor și a cadrelor didactice, proiectul oferă copiilor oportunitatea de a învăța altfel, într-un mediu prietenos, relaxat și plin de entuziasm.
+                                    </p>
+                                    <ul class="list-unstyled small text-navy fw-semibold mb-0">
+                                        <li class="mb-2"><i class="bi bi-check-circle-fill text-gold me-2"></i>Participare 100% gratuită</li>
+                                        <li class="mb-2"><i class="bi bi-people-fill text-gold me-2"></i>Toți copiii din comuna Săucești</li>
+                                        <li><i class="bi bi-star-fill text-gold me-2"></i>Cadre didactice și voluntari</li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Citat proiect -->
+                        <div class="bg-navy text-white rounded-4 p-4 mb-4 border-start border-4 border-warning">
+                            <p class="text-white-50 mb-1">
+                                „Lumea copiilor” este mai mult decât o școală de vară – este o comunitate construită în jurul copilăriei, al generozității și al dorinței de a oferi fiecărui copil șansa unor experiențe frumoase!
+                            </p>
+                            <p class="font-serif fs-5 fw-bold text-gold mb-0">
+                                Pentru că fiecare copil merită o vară de poveste!
+                            </p>
+                        </div>
+
+                        <!-- Galerie foto a proiectului -->
+                        <h5 class="font-serif fw-bold text-navy mb-3">
+                            <i class="bi bi-camera-fill text-gold me-2"></i>Galerie Foto
+                            <small class="text-muted font-sans fw-normal fs-6 ms-1">(apăsați pe o poză pentru a o mări)</small>
+                        </h5>
+                        <div class="row g-3" id="galerie-scoala-vara"></div>
+                    </div>
+                </div>
+            </div>
+
             <!-- Următoarele proiecte se vor adăuga aici, imediat sub acest comentariu -->
 
         </div>
@@ -142,6 +227,13 @@
                     extensie: ".jpg.jpeg",
                     maxPoze: 30,
                     titlu: "Clubul de lectură Colecționarii de cuvinte"
+                },
+                {
+                    containerId: "galerie-scoala-vara",
+                    prefix: "img/sc_vara",
+                    extensie: ".jpg.jpeg",
+                    maxPoze: 30,
+                    titlu: "Școala de vară Lumea copiilor"
                 }
             ];
 
