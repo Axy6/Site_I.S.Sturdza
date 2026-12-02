@@ -101,12 +101,12 @@
                             </p>
                         </div>
 
-                        <!-- Galerie foto a proiectului -->
+                        <!-- Carusel foto a proiectului -->
                         <h5 class="font-serif fw-bold text-navy mb-3">
                             <i class="bi bi-camera-fill text-gold me-2"></i>Galerie Foto
                             <small class="text-muted font-sans fw-normal fs-6 ms-1">(apăsați pe o poză pentru a o mări)</small>
                         </h5>
-                        <div class="row g-3" id="galerie-club-lectura"></div>
+                        <div id="galerie-club-lectura"></div>
                     </div>
                 </div>
             </div>
@@ -186,12 +186,12 @@
                             </p>
                         </div>
 
-                        <!-- Galerie foto a proiectului -->
+                        <!-- Carusel foto a proiectului -->
                         <h5 class="font-serif fw-bold text-navy mb-3">
                             <i class="bi bi-camera-fill text-gold me-2"></i>Galerie Foto
                             <small class="text-muted font-sans fw-normal fs-6 ms-1">(apăsați pe o poză pentru a o mări)</small>
                         </h5>
-                        <div class="row g-3" id="galerie-scoala-vara"></div>
+                        <div id="galerie-scoala-vara"></div>
                     </div>
                 </div>
             </div>
@@ -223,6 +223,7 @@
             const galeriiProiecte = [
                 {
                     containerId: "galerie-club-lectura",
+                    caruselId: "caruselClubLectura",
                     prefix: "img/club_lectura_",
                     extensie: ".jpg.jpeg",
                     maxPoze: 30,
@@ -230,8 +231,9 @@
                 },
                 {
                     containerId: "galerie-scoala-vara",
+                    caruselId: "caruselScoalaVara",
                     prefix: "img/sc_vara",
-                    extensie: ".jpeg",
+                    extensie: ".jpg.jpeg",
                     maxPoze: 30,
                     titlu: "Școala de vară Lumea copiilor"
                 }
@@ -240,26 +242,79 @@
             const imgMarita = document.getElementById("imagineMaritaProiect");
             const modalFoto = new bootstrap.Modal(document.getElementById("modalFotoProiect"));
 
-            galeriiProiecte.forEach(proiect => {
+            function verificaImagine(src) {
+                return new Promise(resolve => {
+                    const img = new Image();
+                    img.onload = () => resolve(src);
+                    img.onerror = () => resolve(null);
+                    img.src = src;
+                });
+            }
+
+            galeriiProiecte.forEach(async proiect => {
                 const container = document.getElementById(proiect.containerId);
                 if (!container) return;
 
+                const verificari = [];
                 for (let i = 1; i <= proiect.maxPoze; i++) {
-                    const cale = `${proiect.prefix}${i}${proiect.extensie}`;
-                    const col = document.createElement("div");
-                    col.className = "col-6 col-md-4 col-lg-3";
-                    col.innerHTML = `
-                        <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
-                            <img src="${cale}"
-                                 alt="${proiect.titlu} ${i}"
-                                 class="w-100"
-                                 style="height: 200px; object-fit: cover; cursor: pointer;"
-                                 onclick="deschidePozaProiect('${cale}')"
-                                 onerror="this.closest('.col-6').remove()">
+                    verificari.push(verificaImagine(`${proiect.prefix}${i}${proiect.extensie}`));
+                }
+
+                const rezultate = await Promise.all(verificari);
+                const pozeValide = rezultate.filter(src => src !== null);
+
+                if (pozeValide.length === 0) return;
+
+                const peSlide = 3;
+                let slidesHTML = "";
+
+                for (let i = 0; i < pozeValide.length; i += peSlide) {
+                    const isActive = i === 0 ? "active" : "";
+                    let coloaneHTML = "";
+
+                    for (let j = i; j < i + peSlide && j < pozeValide.length; j++) {
+                        const cale = pozeValide[j];
+                        coloaneHTML += `
+                            <div class="col-12 col-md-4">
+                                <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
+                                    <img src="${cale}"
+                                         alt="${proiect.titlu} ${j + 1}"
+                                         class="w-100"
+                                         style="height: 230px; object-fit: cover; cursor: pointer;"
+                                         onclick="deschidePozaProiect('${cale}')">
+                                </div>
+                            </div>
+                        `;
+                    }
+
+                    slidesHTML += `
+                        <div class="carousel-item ${isActive}">
+                            <div class="row g-3 px-md-5 justify-content-center">
+                                ${coloaneHTML}
+                            </div>
                         </div>
                     `;
-                    container.appendChild(col);
                 }
+
+                const butoaneNavigare = pozeValide.length > peSlide ? `
+                    <button class="carousel-control-prev" type="button" data-bs-target="#${proiect.caruselId}" data-bs-slide="prev" style="width: 5%;">
+                        <span class="carousel-control-prev-icon bg-navy rounded-circle p-3 shadow" aria-hidden="true"></span>
+                        <span class="visually-hidden">Înapoi</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#${proiect.caruselId}" data-bs-slide="next" style="width: 5%;">
+                        <span class="carousel-control-next-icon bg-navy rounded-circle p-3 shadow" aria-hidden="true"></span>
+                        <span class="visually-hidden">Înainte</span>
+                    </button>
+                ` : "";
+
+                container.innerHTML = `
+                    <div id="${proiect.caruselId}" class="carousel slide" data-bs-ride="carousel">
+                        <div class="carousel-inner">
+                            ${slidesHTML}
+                        </div>
+                        ${butoaneNavigare}
+                    </div>
+                `;
             });
 
             window.deschidePozaProiect = function (src) {
