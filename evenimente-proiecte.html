@@ -265,54 +265,46 @@
 
                 if (pozeValide.length === 0) return;
 
-                const peSlide = 3;
                 let slidesHTML = "";
 
-                for (let i = 0; i < pozeValide.length; i += peSlide) {
-                    const isActive = i === 0 ? "active" : "";
-                    let coloaneHTML = "";
-
-                    for (let j = i; j < i + peSlide && j < pozeValide.length; j++) {
-                        const cale = pozeValide[j];
-                        coloaneHTML += `
-                            <div class="col-12 col-md-4">
-                                <div class="card border-0 shadow-sm rounded-4 overflow-hidden h-100">
-                                    <img src="${cale}"
-                                         alt="${proiect.titlu} ${j + 1}"
-                                         class="w-100"
-                                         style="height: 230px; object-fit: cover; cursor: pointer;"
-                                         onclick="deschidePozaProiect('${cale}')">
-                                </div>
-                            </div>
-                        `;
-                    }
-
+                pozeValide.forEach((cale, index) => {
+                    const isActive = index === 0 ? "active" : "";
                     slidesHTML += `
                         <div class="carousel-item ${isActive}">
-                            <div class="row g-3 px-md-5 justify-content-center">
-                                ${coloaneHTML}
+                            <div class="position-relative bg-light rounded-4 overflow-hidden border d-flex align-items-center justify-content-center"
+                                 style="height: clamp(260px, 55vw, 430px);">
+                                <img src="${cale}"
+                                     alt="${proiect.titlu} ${index + 1}"
+                                     class="w-100 h-100"
+                                     style="object-fit: contain; cursor: pointer;"
+                                     onclick="deschidePozaProiect('${cale}')">
+                                <span class="badge bg-navy text-gold position-absolute bottom-0 end-0 m-3 px-3 py-2">
+                                    ${index + 1} / ${pozeValide.length}
+                                </span>
                             </div>
                         </div>
                     `;
-                }
+                });
 
-                const butoaneNavigare = pozeValide.length > peSlide ? `
-                    <button class="carousel-control-prev" type="button" data-bs-target="#${proiect.caruselId}" data-bs-slide="prev" style="width: 5%;">
+                const butoaneNavigare = pozeValide.length > 1 ? `
+                    <button class="carousel-control-prev" type="button" data-bs-target="#${proiect.caruselId}" data-bs-slide="prev">
                         <span class="carousel-control-prev-icon bg-navy rounded-circle p-3 shadow" aria-hidden="true"></span>
                         <span class="visually-hidden">Înapoi</span>
                     </button>
-                    <button class="carousel-control-next" type="button" data-bs-target="#${proiect.caruselId}" data-bs-slide="next" style="width: 5%;">
+                    <button class="carousel-control-next" type="button" data-bs-target="#${proiect.caruselId}" data-bs-slide="next">
                         <span class="carousel-control-next-icon bg-navy rounded-circle p-3 shadow" aria-hidden="true"></span>
                         <span class="visually-hidden">Înainte</span>
                     </button>
                 ` : "";
 
                 container.innerHTML = `
-                    <div id="${proiect.caruselId}" class="carousel slide" data-bs-ride="carousel">
-                        <div class="carousel-inner">
-                            ${slidesHTML}
+                    <div class="mx-auto" style="max-width: 760px;">
+                        <div id="${proiect.caruselId}" class="carousel slide" data-bs-ride="carousel">
+                            <div class="carousel-inner rounded-4 shadow-sm">
+                                ${slidesHTML}
+                            </div>
+                            ${butoaneNavigare}
                         </div>
-                        ${butoaneNavigare}
                     </div>
                 `;
             });
